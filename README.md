@@ -261,3 +261,9 @@ Tipray-GreenShield-Decryption-Assistant/
 **一次 F8，省下重复点击；一次 MCP 接入，让 Agent 遇到密文也能继续完成工作。**
 
 </div>
+
+---
+
+<!-- jedliuai-footer -->
+由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
+这个项目在我网站上的介绍：[jedliuai.com/lab/greenshield-decryption-assistant](https://jedliuai.com/lab/greenshield-decryption-assistant/)
