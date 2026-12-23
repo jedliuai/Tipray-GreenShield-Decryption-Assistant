@@ -251,8 +251,8 @@ Tipray-GreenShield-Decryption-Assistant/
 由 [Jed Liu（@jedliuai）](https://github.com/jedliuai) 维护，持续构建面向个人与小团队的本地优先 AI Agent、自动化和创作者工具。
 
 - [codex-runtime-repair](https://github.com/jedliuai/codex-runtime-repair)：诊断与修复 Codex 本地运行环境。
-- [codex-cleaner](https://github.com/jedliuai/codex-cleaner)：安全整理 Codex 本地缓存与历史数据。
-- [更多公开项目与文档](https://docs.jedliuai.com)
+- [Jed-agent-PCcleaner-skill](https://github.com/jedliuai/Jed-agent-PCcleaner-skill)：让 AI 找出电脑里的大文件，由你选删、归档或留。
+- [更多公开项目与文档](https://jedliuai.com/open-source/)
 
 ---
 
@@ -265,5 +265,5 @@ Tipray-GreenShield-Decryption-Assistant/
 ---
 
 <!-- jedliuai-footer -->
-由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
-这个项目在我网站上的介绍：[jedliuai.com/lab/greenshield-decryption-assistant](https://jedliuai.com/lab/greenshield-decryption-assistant/)
+由 **[杰德Jed](https://jedliuai.com/)**（Jed Liu）维护 · 用 AI 重构工作、生活与创作。<br />
+[这个项目的介绍](https://jedliuai.com/lab/greenshield-decryption-assistant/) · [全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
