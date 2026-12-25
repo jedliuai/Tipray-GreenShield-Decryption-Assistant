@@ -253,7 +253,6 @@ If the project saves you time, consider starring it, sharing it with colleagues 
 Maintained by [Jed Liu (@jedliuai)](https://github.com/jedliuai), who builds local-first AI-agent, automation, and creator tools for individuals and small teams.
 
 - [codex-runtime-repair](https://github.com/jedliuai/codex-runtime-repair) — diagnose and repair local Codex runtime problems.
-- [codex-cleaner](https://github.com/jedliuai/codex-cleaner) — safely inspect and clean local Codex caches and history.
 - [More projects and documentation](https://docs.jedliuai.com)
 
 ---
